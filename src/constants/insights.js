@@ -1,0 +1,42 @@
+export const aiInsights = [
+  {
+    id: 1,
+    icon: '📊',
+    title: 'Banking Sector Momentum',
+    tag: 'High Confidence',
+    tagColor: 'high',
+    text: 'Banking stocks showing strong upside momentum with positive breadth.',
+  },
+  {
+    id: 2,
+    icon: '⚠️',
+    title: 'Overweight IT Expense',
+    tag: 'Medium Risk',
+    tagColor: 'medium',
+    text: 'Your IT exposure is 18% above the market average.',
+  },
+  {
+    id: 3,
+    icon: '⚙️',
+    title: 'Options Strategy Setup',
+    tag: 'Opportunity',
+    tagColor: 'opportunity',
+    text: 'Volatility auto expansion recommended for current market.',
+  },
+  {
+    id: 4,
+    icon: '🎯',
+    title: 'Market Reversal Signal',
+    tag: 'High Confidence',
+    tagColor: 'high',
+    text: 'Key support levels have held, indicating potential upside move.',
+  },
+  {
+    id: 5,
+    icon: '📈',
+    title: 'Sector Rotation Alert',
+    tag: 'Medium Confidence',
+    tagColor: 'medium',
+    text: 'Energy sector showing strong relative strength against indices.',
+  },
+];
